@@ -2982,3 +2982,22 @@ html {
     background-repeat:no-repeat !important;
   }
 }
+
+/* Inicio: duplicado del CTA de Carta sobre el carrusel. */
+.home-slider > .home-hero-carta.btn {
+  position:absolute; z-index:5; bottom:clamp(55px, 8vh, 95px);
+  left:50%; transform:translateX(-50%);
+  background:rgba(0,0,0,.58); min-width:126px; padding:8px 26px;
+  font-size:14px; text-shadow:none;
+}
+@media (min-width:821px) and (pointer:fine) {
+  .home-slider > .home-hero-carta.btn { font-size:16px; }
+}
+.home-slider > .home-hero-carta.btn:is(:hover,:active,:focus-visible) {
+  background-color:rgba(255,255,255,.76); color:#050505; border-color:#fff;
+}
+@media (hover:none) and (pointer:coarse) {
+  .home-slider > .home-hero-carta.btn:hover:not(:active) {
+    background-color:rgba(0,0,0,.58); color:#fff; border-color:#fff;
+  }
+}
