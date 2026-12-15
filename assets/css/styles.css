@@ -3004,5 +3004,5 @@ html {
 
 /* Inicio móvil: evitar duplicar el botón de carta bajo la portada. */
 @media (max-width:820px) {
-  .home-page .home-discover .copy > .home-carta-btn { display:none; }
+  .home-page .home-discover .copy > .home-carta-btn { display:none!important; }
 }
