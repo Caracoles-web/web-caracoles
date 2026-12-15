@@ -3001,3 +3001,8 @@ html {
     background-color:rgba(0,0,0,.58); color:#fff; border-color:#fff;
   }
 }
+
+/* Inicio móvil: evitar duplicar el botón de carta bajo la portada. */
+@media (max-width:820px) {
+  .home-page .home-discover .copy > .home-carta-btn { display:none; }
+}
